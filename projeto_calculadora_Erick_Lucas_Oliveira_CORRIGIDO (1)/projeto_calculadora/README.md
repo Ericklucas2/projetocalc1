@@ -54,14 +54,6 @@ java -cp out calculadora.TesteCalculadora
 
 Os testes exibem entradas, resultado esperado, resultado obtido e status. Foram verificados soma, subtração, multiplicação, divisão, divisão por zero e operador inválido.
 
-## Prints
-Adicione seus próprios prints da execução dos testes e da documentação JavaDoc na pasta `prints/` e insira-os aqui, por exemplo:
-
-```markdown
-![Testes executados](prints/testes.png)
-![JavaDoc no navegador](prints/javadoc.png)
-```
-
 ## JavaDoc
 A documentação HTML foi gerada com:
 
@@ -71,8 +63,6 @@ javadoc -encoding UTF-8 -d docs -sourcepath src calculadora
 
 Abra `docs/index.html` no navegador para visualizar a documentação.
 
-## Refatoração e versionamento
-A branch solicitada na atividade deve se chamar `Refatoracao`. Faça commits organizados e envie as branches `main` e `Refatoracao` para o GitHub.
 
 ## Repositório
-**Link do GitHub:** substitua este texto pelo endereço do seu repositório depois de publicá-lo.
+**Link do GitHub:** https://github.com/Ericklucas2/projetocalc1.git
